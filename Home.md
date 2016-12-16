@@ -3,7 +3,7 @@
 ##Software Review
 
 ###Apa Itu Wrike?
-Wrike adalah software yang telah mendapatkan penghargaan sebagai _online project management_, yang di rancang dengan tujuan utama: untuk meningkatkan kecepatan dan efisiensi kerja dalam _co-located_ dan _distributed groups_. Fleksibilitas yang disediakan oleh Wrike memungkinkan banyak groups untuk berkolaborasi and menyelesaikan beberapa tugas secara efektif dari satu lokasi. Layanan yang dimiliki memungkinkan anda untuk menjadwal, memprioritaskan, mendiskusikan, serta memantau kerja dan progress secara real time — segalanya hanya dengan meng-click mouse.
+<p>Wrike adalah software yang telah mendapatkan penghargaan sebagai _online project management_, yang di rancang dengan tujuan utama: untuk meningkatkan kecepatan dan efisiensi kerja dalam _co-located_ dan _distributed groups_. Fleksibilitas yang disediakan oleh Wrike memungkinkan banyak groups untuk berkolaborasi and menyelesaikan beberapa tugas secara efektif dari satu lokasi. Layanan yang dimiliki memungkinkan anda untuk menjadwal, memprioritaskan, mendiskusikan, serta memantau kerja dan progress secara real time — segalanya hanya dengan meng-click mouse. </p>
     
 Wrike telah digunakan sebagai project management software oleh banyak perusahaan-perusahaan besar seperti, such as, Google, Stanford University, Adobe, HTC, dan EA Sports.
 
