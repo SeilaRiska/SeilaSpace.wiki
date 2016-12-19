@@ -1,5 +1,11 @@
+* Nama  : Seila Riska Faricha Daerina
+* NIM   : 145150400111118
+* Kelas : DPSI - P
+
+
 #[WRIKE](http://www.wrike.com/)
 ![Img](https://github.com/SeilaRiska/SeilaSpace/blob/master/q.JPG)
+
 
 ##Software Review
 
@@ -9,11 +15,7 @@
 Wrike telah digunakan sebagai project management software oleh banyak perusahaan-perusahaan besar seperti, Google, Stanford University, Adobe, HTC, dan EA Sports.
 
 ###Kelebihan Wrike
-Wrike is loaded with business collaboration and information management features that will take your business a higher level. Benefits of using Wrike include:
-    1. Having just one hub for all of your work.
-    2. User-friendly navigation which makes things easy for you and your teams.
-    3. Excellent security measures are in place to ensure that no one other than authorized personnel can access the information and other files stored in your online database.
-    4. With mobile apps, you can easily track and monitor progress from your mobile phones anytime, anywhere.
+Wrike sarat dengan fitur kolaborasi bisnis dan manajemen informasi yang akan membawa bisnis Anda ke tingkat yang lebih tinggi. Manfaat menggunakan Wrike meliputi: 1. Memiliki hanya satu hub untuk semua pekerjaan Anda. 2. navigasi User-friendly yang membuat hal-hal mudah bagi Anda dan tim Anda. 3. langkah-langkah keamanan yang sangat baik berada di tempat untuk memastikan bahwa tidak ada orang lain selain petugas yang berwenang dapat mengakses informasi dan file lain yang tersimpan dalam database online Anda. 4. Dengan aplikasi mobile, Anda dapat dengan mudah melacak dan memantau progress dari ponsel Anda kapan saja, di mana saja.
 
 ###Wrike Features
     * Task management
